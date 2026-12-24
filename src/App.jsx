@@ -23,7 +23,7 @@ export default function App() {
         <Link className="brand" to="/"><Landmark size={32}/>Civic</Link>
         <nav>
           <NavLink to="/" end>Servicii</NavLink>
-          <NavLink to="/ajutor">Ghid</NavLink>
+          <NavLink to="/ghid">Ghid</NavLink>
         </nav>
       </div>
     </header>
